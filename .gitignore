@@ -1,0 +1,17 @@
+# Dependencies
+/client/node_modules
+
+/server/build
+/server/node_modules
+
+
+
+# Environment files
+/client/.env
+/server/.env
+
+
+/server/uploads
+/server/tmp
+/server/package-lock.json
+/client/package-lock.json
